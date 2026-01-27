@@ -3,42 +3,68 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Página Principal</title>
-    <script src="https://cdn.tailwindcss.com"></script>
+    <title>Inicio</title>
+    <link rel="stylesheet" href="styles/variables.css">
+    <link rel="stylesheet" href="styles/globals.css">
+    <link rel="stylesheet" href="components/sections/banner/Hero.css">
+    <link rel="stylesheet" href="components/common/Button/Button.css">
+    <link rel="stylesheet" href="components/layout/Footer/Footer.css">
 </head>
-<body class="bg-slate-50 text-slate-800 antialiased selection:bg-indigo-100">
-
-    <main class="flex flex-col items-center justify-center min-h-screen p-6 md:p-12">
+<body>
+    <main class="main-container">
         
-        <div class="max-w-2xl w-full text-center space-y-6 mb-12">
-            <h1 class="text-6xl md:text-7xl font-bold tracking-tighter text-slate-900">
-                Pagina principal<span class="text-indigo-500">.</span>
+        <section class="hero-section">
+            <h1 class="hero-title">
+                Diseño, Código y <span class="highlight">Propósito</span>.
             </h1>
             
-            <div class="space-y-4">
-                <p class="text-xl md:text-2xl text-slate-600 font-light leading-relaxed">
-                    Bienvenido a mi espacio digital. Un rincón diseñado para explorar la creatividad, la técnica y las historias que nos definen.
+            <div class="hero-intro-box">
+                <p class="hero-subtitle">
+                    Soy un apasionado por la creación técnica y el crecimiento personal. 
+                    Mi enfoque se basa en la disciplina de la <strong>natación</strong>, 
+                    la lógica de la <strong>programación</strong> 
+                    y la sensibilidad de la <strong>música</strong>.
                 </p>
-                <p class="text-base text-slate-400 max-w-md mx-auto">
-                    Explora los proyectos de rediseño o conoce más sobre mi trayectoria personal y aspiraciones artísticas.
+
+                <div class="hobbies-grid">
+                    <span>Natación</span>
+                    <span>Programación</span>
+                    <span>Guitarra</span>
+                    <span>Montañismo</span>
+                </div>
+
+                <p class="hero-motto">
+                    "El trabajo bien hecho" — Dedico el tiempo necesario para asegurar 
+                    que cada entrega sea ordenada y completa.
                 </p>
             </div>
-        </div>
 
-        <nav class="flex flex-col sm:flex-row items-center gap-6">
-            <a href="rediseño.html" class="group relative px-10 py-3 font-medium text-slate-500 hover:text-indigo-600 transition-all">
-                <span class="relative z-10">Rediseño Kinal</span>
-                <div class="absolute inset-0 bg-indigo-50 rounded-full scale-75 opacity-0 group-hover:scale-100 group-hover:opacity-100 transition-all duration-300"></div>
-            </a>
+            <nav class="nav-container">
+                <a href="rediseño.html" class="btn-outline">Rediseño Kinal</a>
+                <a href="autobiografia.html" class="btn-solid">Conoce mi Historia</a>
+            </nav>
+        </section>
 
-            <a href="autobiografia.html" class="px-10 py-3 bg-slate-900 text-white font-medium rounded-full shadow-xl shadow-slate-200 hover:bg-indigo-600 hover:shadow-indigo-100 transition-all duration-300 transform hover:-translate-y-1">
-                Autobiografía
-            </a>
-        </nav>
-
-        <footer class="absolute bottom-8 text-slate-300 text-xs tracking-[0.2em] uppercase">
-            Mmxvi • Portafolio Personal
-        </footer>
+        <footer class="main-footer">
+            <div class="footer-container">
+                <div class="footer-info">
+                    <p class="footer-motto">
+                    <span class="dot"></span> 
+                        "El trabajo bien hecho"
+                    </p>
+                </div>
+        
+                <nav class="footer-nav">
+                    <a href="mailto:lchoxon-2021286@kinal.edu.gt">Contacto</a>
+                    <a href="https://github.com/Lendrock" target="_blank">GitHub</a>
+                    <a href="https://github.com/Lendrock/PaginaWebSexto.git" target="_blank">Link del proyecto</a>
+                </nav>
+            </div>
+    
+            <div class="footer-copyright">
+                <p>© 2026 • Portafolio Personal • Mmxvi</p>
+            </div>
+            </footer>
 
     </main>
    
