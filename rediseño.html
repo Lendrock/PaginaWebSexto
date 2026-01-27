@@ -3,65 +3,145 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Kinal | Centro Educativo Técnico Laboral</title>
-    <script src="https://cdn.tailwindcss.com"></script>
+    <title>Rediseño Kinal | Excelencia Técnica 2026</title>
+    <link rel="stylesheet" href="styles/variables.css">
+    <link rel="stylesheet" href="styles/globals.css">
+    <link rel="stylesheet" href="components/sections/kinal/Kinal.css">
+    <link rel="stylesheet" href="components/common/Button/Button.css">
+    <link rel="stylesheet" href="components/layout/Footer/Footer.css">
+    <link rel="icon" type="image/x-icon" href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRk3obdtPWWYlxh6qvivw3c5yNM6fqdc3s78Q&s">
 </head>
-<body class="bg-white text-slate-800 antialiased font-sans">
+<body>
 
-    <nav class="flex justify-between items-center px-10 py-6 border-b border-slate-100">
-        <div class="text-2xl font-bold tracking-tighter text-orange-500">
-            KINAL<span class="text-blue-900">.</span>
+    <nav class="kinal-nav">
+        <div class="kinal-logo">KINAL<span>.</span></div>
+        <div class="kinal-menu">
+            <a href="#especialidades">Especialidades</a>
+            <a href="#alianzas">Alianzas</a>
+            <a href="#admisiones">Proceso</a>
         </div>
-        <div class="hidden md:flex gap-8 text-sm font-medium uppercase tracking-widest text-slate-500">
-            <a href="#" class="hover:text-blue-900 transition-colors">Carreras</a>
-            <a href="#" class="hover:text-blue-900 transition-colors">Cursos Cortos</a>
-            <a href="#" class="hover:text-blue-900 transition-colors">Empresas</a>
-        </div>
-        <a href="#" class="px-5 py-2 border border-blue-900 text-blue-900 text-sm font-semibold rounded-full hover:bg-blue-900 hover:text-white transition-all">
-            Admisiones 2026
-        </a>
+        <a href="index.html" class="btn-admission">Volver al Portafolio</a>
     </nav>
 
-    <header class="max-w-6xl mx-auto px-6 py-24 text-center">
-        <span class="inline-block px-4 py-1.5 mb-6 text-xs font-bold tracking-widest text-blue-600 bg-blue-50 rounded-full uppercase">
-            Formación para el trabajo
-        </span>
-        <h1 class="text-5xl md:text-7xl font-bold text-slate-900 mb-8 tracking-tight">
-            Trasciende a través de <br> <span class="text-blue-900">la excelencia técnica.</span>
-        </h1>
-        <p class="max-w-2xl mx-auto text-lg text-slate-500 leading-relaxed mb-12">
-            Más de 60 años formando profesionales íntegros con estándares internacionales. Tu futuro técnico y humano comienza aquí.
-        </p>
-        <div class="flex flex-col sm:flex-row justify-center gap-4">
-            <button class="px-10 py-4 bg-blue-900 text-white rounded-xl font-medium shadow-lg hover:bg-blue-800 transition-all">
-                Ver oferta académica
-            </button>
-            <button class="px-10 py-4 bg-white border border-slate-200 text-slate-700 rounded-xl font-medium hover:bg-slate-50 transition-all">
-                Conocer el centro
-            </button>
+    <header class="kinal-hero">
+        <div class="video-background">
+            <iframe 
+                src="https://www.youtube.com/embed/ubEdpxo8oyk?autoplay=1&mute=1&loop=1&playlist=ubEdpxo8oyk&controls=0&showinfo=0&rel=0&modestbranding=1&iv_load_policy=3&enablejsapi=1&origin=http://127.0.0.1" 
+                frameborder="0" 
+                allow="autoplay; encrypted-media" 
+                allowfullscreen>
+            </iframe>
+            <div class="video-overlay"></div>
+        </div>
+
+        <div class="hero-content-wrapper">
+            <span class="badge">65 Años Transformando Vidas</span>
+            <h1 class="kinal-title">Técnicos de Clase Mundial con <span class="highlight">Valores Íntegros.</span></h1>
+            <p class="kinal-description">
+                En Kinal, no solo enseñamos a usar herramientas; formamos hombres de bien capaces de 
+                liderar la industria tecnológica e industrial de la región bajo estándares de calidad internacional.
+            </p>
         </div>
     </header>
 
-    <section class="bg-slate-50 py-20 border-y border-slate-100">
-        <div class="max-w-6xl mx-auto px-6 grid grid-cols-1 md:grid-cols-3 gap-12 text-center">
-            <div>
-                <h3 class="text-4xl font-bold text-blue-900">+1,500</h3>
-                <p class="text-slate-500 mt-2 font-medium">Alumnos graduados al año</p>
+    <section id="especialidades" class="info-section">
+        <h2 class="section-subtitle">Nuestros Peritos Técnicos</h2>
+        <div class="specialties-grid">
+            <div class="spec-card">
+                <div class="spec-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg>
+                </div>
+                <h3>Informática</h3>
+                <p>Desarrollo de software, gestión de redes y ciberseguridad con enfoque en lenguajes modernos.</p>
             </div>
-            <div>
-                <h3 class="text-4xl font-bold text-blue-900">95%</h3>
-                <p class="text-slate-500 mt-2 font-medium">Inserción laboral inmediata</p>
+            
+            <div class="spec-card">
+                <div class="spec-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"></path></svg>
+                </div>
+                <h3>Electricidad</h3>
+                <p>Instalaciones industriales, automatización y control de procesos eléctricos avanzados.</p>
             </div>
-            <div>
-                <h3 class="text-4xl font-bold text-blue-900">20+</h3>
-                <p class="text-slate-500 mt-2 font-medium">Carreras técnicas de alto nivel</p>
+            
+            <div class="spec-card">
+                <div class="spec-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="7" cy="17" r="2"></circle><circle cx="17" cy="17" r="2"></circle><path d="M5 17H2v-3c0-1 1-2 2-2h1l1.2-4.6c.2-.9 1.1-1.4 2-1.4h6.4c.9 0 1.8.5 2 1.4L18 12h1c1 0 2 1 2 2v3h-3"></path><path d="M7 17h10"></path></svg>
+                </div>
+                <h3>Mecánica Automotriz</h3>
+                <p>Diagnóstico electrónico y mantenimiento de sistemas vehiculares de última generación.</p>
+            </div>
+            
+            <div class="spec-card">
+                <div class="spec-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19l7-7 3 3-7 7-3-3z"></path><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"></path><path d="M2 2l7.5 1.5"></path><path d="M7.5 3.5L13 18"></path></svg>
+                </div>
+                <h3>Dibujo Técnico</h3>
+                <p>Diseño arquitectónico y modelado 3D para la construcción moderna.</p>
             </div>
         </div>
     </section>
 
-    <footer class="py-12 text-center text-slate-400 text-sm">
-        <p>© 2026 Centro Educativo Técnico Laboral Kinal.</p>
-        <p class="mt-2 tracking-widest uppercase">Formando hombres de bien.</p>
+    <section id="alianzas" class="dark-section">
+        <div class="section-container">
+            <div class="text-content">
+                <h2>Tecnología de Vanguardia</h2>
+                <p>Contamos con talleres equipados por marcas líderes mundiales, 
+                    permitiendo que el estudiante aprenda en entornos reales de trabajo.</p>
+                <div class="partners-logos">
+                    <span>FESTO</span> • <span>CISCO</span> • <span>ORACLE</span> • <span>TOYOTA</span>
+                </div>
+            </div>
+            <div class="stats-mini-grid">
+                <div class="mini-stat"><strong>+30</strong> Talleres Especializados</div>
+                <div class="mini-stat"><strong>ISO 9001</strong> Certificación de Calidad</div>
+            </div>
+        </div>
+    </section>
+
+    <section class="info-section light-bg">
+        <div class="split-layout">
+            <div class="split-text">
+                <h2>Acompañamiento Personalizado</h2>
+                <p>El sistema de preceptoría en Kinal asegura que cada alumno cuente 
+                    con un mentor que guía su crecimiento académico, humano y espiritual.</p>
+                <ul class="check-list">
+                    <li>Escuela para Padres.</li>
+                    <li>Formación en virtudes y valores cristianos.</li>
+                    <li>Prácticas supervisadas en empresas top de Guatemala.</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section id="admisiones" class="cta-section">
+        <div class="cta-box">
+            <h2>¿Listo para trascender?</h2>
+            <p>El proceso de Admisiones 2026 ya está abierto. Únete a la comunidad de técnicos más respetada del país.</p>
+            <div class="cta-buttons">
+                <a href="#" class="btn-solid">Iniciar Proceso</a>
+                <a href="#" class="btn-outline">Descargar Folleto</a>
+            </div>
+        </div>
+    </section>
+    <section class="design-rationale">
+        <div class="rationale-container">
+            <h4>Nota sobre la Evolución Digital</h4>
+            <p>
+                Este rediseño optimiza la experiencia de usuario mediante una narrativa visual inmersiva, 
+                eliminando la saturación de interfaces tradicionales. La integración de activos vectoriales 
+                y una arquitectura de información jerárquica eleva la presencia de Kinal hacia una estética 
+                tecnológica moderna y funcional.
+            </p>
+        </div>
+    </section>
+    <footer class="main-footer">
+        <div class="footer-container">
+            <p class="footer-motto"><span class="dot"></span> "El trabajo bien hecho"</p>
+            <p class="footer-address">6a. Avenida 13-54, Colonia Landívar, Zona 7, Guatemala.</p>
+        </div>
+        <div class="footer-copyright">
+            <p>© 2026 Centro Educativo Técnico Laboral Kinal.</p>
+        </div>
     </footer>
 
 </body>
