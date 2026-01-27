@@ -1,0 +1,116 @@
+.about-container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 4rem 1.5rem;
+}
+
+.nav-back {
+    padding: 2rem;
+}
+
+.link-back {
+    text-decoration: none;
+    color: var(--text-light);
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    transition: var(--transition);
+}
+
+.link-back:hover {
+    color: var(--primary); /* Naranja al hacer hover */
+}
+
+/* Encabezado */
+.about-header {
+    text-align: center;
+    margin-bottom: 4rem;
+}
+
+.profile-icon {
+    width: 80px;
+    height: 80px;
+    background-color: var(--secondary); /* Azul */
+    color: var(--white);
+    border-radius: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 1.5rem;
+    font-size: 2rem;
+    font-weight: bold;
+    transform: rotate(3deg);
+    box-shadow: 0 10px 20px rgba(33, 51, 107, 0.2);
+}
+
+.about-title {
+    font-size: 2.5rem;
+    color: var(--secondary);
+    margin-bottom: 0.5rem;
+}
+
+.about-tagline {
+    color: var(--primary); /* Naranja */
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    font-weight: 600;
+}
+
+/* Contenido */
+.about-content p {
+    font-size: 1.15rem;
+    line-height: 1.8;
+    color: var(--text-main);
+    margin-bottom: 2rem;
+}
+
+.about-content strong {
+    color: var(--secondary);
+}
+
+/* Tarjetas de Hobbies */
+.hobbies-grid-about {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+    margin: 3rem 0;
+}
+
+.hobby-card {
+    padding: 2rem;
+    background: white;
+    border: 1px solid #e2e8f0;
+    border-radius: 20px;
+    transition: var(--transition);
+}
+
+.hobby-card:hover {
+    border-color: var(--primary);
+    transform: translateY(-5px);
+}
+
+.hobby-card h3 {
+    color: var(--secondary);
+    margin-bottom: 1rem;
+}
+
+.hobby-card p {
+    font-size: 0.95rem;
+    color: var(--text-light);
+    margin-bottom: 0;
+}
+
+.final-thought {
+    border-top: 1px solid #e2e8f0;
+    padding-top: 2rem;
+    font-style: italic;
+}
+
+
+/* Responsive */
+@media (min-width: 768px) {
+    .hobbies-grid-about {
+        grid-template-columns: 1fr 1fr;
+    }
+}

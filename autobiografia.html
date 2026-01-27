@@ -3,61 +3,88 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mi Historia | Estudiante de Informática</title>
-    <script src="https://cdn.tailwindcss.com"></script>
+    <title>Leandro Choxón</title>
+    <link rel="stylesheet" href="styles/variables.css">
+    <link rel="stylesheet" href="styles/globals.css">
+    <link rel="stylesheet" href="components/sections/about/About.css">
+    <link rel="stylesheet" href="components/layout/Footer/Footer.css">
 </head>
-<body class="bg-stone-50 text-stone-800 antialiased font-light">
+<body class="bg-light">
 
-    <nav class="p-6">
-        <a href="index.html" class="text-stone-400 hover:text-stone-900 transition-colors flex items-center gap-2 text-sm uppercase tracking-widest">
-            ← Pagina Principal
-        </a>
+    <nav class="nav-back">
+        <a href="index.html" class="link-back">← Inicio</a>
     </nav>
 
-    <main class="max-w-2xl mx-auto px-6 py-12">
+    <main class="about-container">
         
-        <header class="text-center mb-16">
-            <div class="w-20 h-20 bg-blue-900 text-white rounded-2xl mx-auto mb-6 flex items-center justify-center shadow-lg transform rotate-3">
-                <span class="text-2xl font-bold">K</span>
+        <header class="about-header">
+            <div class="profile-icon">
+                <span>L</span>
             </div>
-            <h1 class="text-4xl font-semibold text-stone-900 mb-2 tracking-tight">Sobre mí</h1>
-            <p class="text-stone-500 uppercase tracking-widest text-xs">Estudiante • Desarrollador • Deportista</p>
+            <h1 class="about-title">Leandro Johann Choxón Maldonado</h1>
+            <p class="about-tagline">18 de Enero, 2008 • Perito en Informática • Deportista</p>
         </header>
 
-        <article class="space-y-8 text-lg leading-relaxed text-stone-700">
+        <article class="about-content">
             <p>
-                Tengo 17 años y actualmente me encuentro en una de las etapas más emocionantes de mi formación: soy estudiante en el Centro Educativo Técnico Laboral Kinal, donde formo parte de la carrera de Informática. 
+                Mi camino ha estado marcado por la versatilidad. Desde muy pequeño, he explorado 
+                el mundo a través del movimiento y el arte, participando en disciplinas como la 
+                <strong>natación y la acrobacia</strong>. Mi paso por el mundo de la acrobacia me 
+                llevo a un curso de circo, no solo fue una etapa de presentaciones, 
+                sino una escuela de confianza y dominio físico.
             </p>
 
             <p>
-                Aunque voy empezando en este vasto mundo de la tecnología y el código, cada línea que escribo es un paso hacia mi meta de crear soluciones digitales que impacten. Me considero un aprendiz curioso, explorando las bases de lo que será mi futuro profesional.
+                La curiosidad me llevó a los <strong>Scouts de Guatemala</strong> y al 
+                <strong>Conservatorio de Guatemala</strong>, donde aprendí a tocar la guitarra. 
+                Estas experiencias forjaron en mí la paciencia y la armonía que hoy aplico en 
+                cada proyecto técnico que emprendo.
             </p>
 
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 pt-6">
-                <div class="p-6 bg-white border border-stone-200 rounded-2xl">
-                    <h3 class="font-semibold text-stone-900 mb-2 flex items-center gap-2">
-                        🏊‍♂️ Natación
-                    </h3>
-                    <p class="text-sm text-stone-500">Es mi espacio de disciplina y libertad. En el agua encuentro el equilibrio que necesito después de un día frente a la pantalla.</p>
+            <p>
+                Actualmente, estoy por cerrar un ciclo fundamental en <strong>Kinal</strong>, 
+                graduándome de Perito en Informática. He aprendido de lenguajes como 
+                <strong>JAVA y JavaScript</strong>, además de gestionar estructuras con <strong>SQL</strong>, 
+                siempre bajo el estándar del "Trabajo bien hecho".
+            </p>
+
+            <div class="hobbies-grid-about">
+                <div class="hobby-card">
+                    <h3>Acrobacia & Circo</h3>
+                    <p>Dominio físico y presentaciones en vivo que forjaron mi disciplina.</p>
                 </div>
-                <div class="p-6 bg-white border border-stone-200 rounded-2xl">
-                    <h3 class="font-semibold text-stone-900 mb-2 flex items-center gap-2">
-                        🎵 Música
-                    </h3>
-                    <p class="text-sm text-stone-500">Mi compañera constante. Desde el estudio hasta el descanso, siempre hay una melodía que marca el ritmo de mi día.</p>
+                <div class="hobby-card">
+                    <h3>Scouts & Música</h3>
+                    <p>Valores, liderazgo y la sensibilidad de la guitarra del conservatorio.</p>
+                </div>
+                <div class="hobby-card">
+                    <h3>Natación</h3>
+                    <p>Mi espacio de libertad y equilibrio mental constante.</p>
+                </div>
+                <div class="hobby-card">
+                    <h3>Futuro USAC</h3>
+                    <p>Próxima meta: Ingeniería en Sistemas para seguir creando tecnología.</p>
                 </div>
             </div>
 
-            <p class="pt-6">
-                Mi paso por Kinal no solo se trata de técnica, sino de crecer como persona y profesional. Estoy emocionado por lo que está por venir y por todas las habilidades que estoy adquiriendo en este camino informático.
+            <p class="final-thought">
+                Cada línea de código que escribo lleva consigo la nostalgia de la tradición musical y 
+                la precisión de un salto acrobático.
             </p>
         </article>
-
-        <footer class="mt-20 pt-10 border-t border-stone-200 w-full text-center">
-            <p class="text-stone-400 text-sm italic italic">Construyendo el futuro, código a código.</p>
-        </footer>
-
     </main>
-   
+
+    <footer class="main-footer">
+        <div class="footer-container">
+            <p class="footer-motto"><span class="dot"></span> "El trabajo bien hecho"</p>
+            <nav class="footer-nav">
+                <a href="https://github.com/Lendrock">GitHub</a>
+                <a href="https://github.com/Lendrock/PaginaWebSexto.git">Link del proyecto</a>
+            </nav>
+        </div>
+        <div class="footer-copyright">
+            <p>© 2026 • Portafolio Personal • Leandro Choxón</p>
+        </div>
+    </footer>
 </body>
 </html>
